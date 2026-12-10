@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diego Gómez — Enduro Rider &amp; Bike Tester</title>
+  <meta name="description" content="Diego Gómez: enduro MTB racer and bike tester for BIKE magazine (Spain). Races, international press launches and product tests.">
+  <meta name="theme-color" content="#0d0f0e">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <!-- ============ CABECERA / NAVEGACIÓN ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo"><img src="img/logo.png" alt="" width="160" height="122"><span>DIEGO GÓMEZ</span></a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only" data-i18n="ui.menu">Menu</span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#races" data-i18n="nav.races">Races</a>
+        <a href="#launches" data-i18n="nav.launches">Launches</a>
+        <a href="#covers" data-i18n="nav.covers">Covers</a>
+        <a href="#tests" data-i18n="nav.tests">Tests</a>
+        <a href="#values" data-i18n="nav.values">Values</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en">EN</button>
+        <button data-lang="es">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section id="top" class="hero">
+      <!-- Foto de portada: el navegador elige el tamaño según la pantalla (srcset) -->
+      <div class="hero-media">
+        <img src="img/diego-hero.jpg"
+             srcset="img/diego-hero-1100.jpg 1100w, img/diego-hero.jpg 2000w"
+             sizes="(min-width: 960px) 62vw, 100vw"
+             alt="Diego Gómez with his eMTB on a rocky mountain viewpoint"
+             width="2000" height="1333" fetchpriority="high">
+      </div>
+      <div class="container hero-inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Enduro rider · Bike tester</p>
+        <h1 class="hero-title">Diego<br><span>Gómez</span></h1>
+        <p class="hero-lead" data-i18n="hero.lead">Enduro racer and bike tester for BIKE magazine (Spain). I test it and tell its story.</p>
+        <div class="hero-actions">
+          <a href="#races" class="btn btn-primary" data-i18n="hero.cta">Track record</a>
+          <button type="button" class="btn btn-ghost" id="print-btn" data-i18n="hero.pdf">Download PDF</button>
+        </div>
+
+        <ul class="stats">
+          <li class="stat-featured"><a href="#covers"><strong>5</strong><span data-i18n="stats.covers">BIKE magazine covers</span></a></li>
+          <li><strong>4</strong><span data-i18n="stats.launches">international press launches</span></li>
+          <li><strong>9</strong><span data-i18n="stats.tests">bike tests published</span></li>
+          <li><strong>2×P2</strong><span data-i18n="stats.podiums">U23 enduro podiums</span></li>
+          <li><strong>5</strong><span data-i18n="stats.trial">years racing trial</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker">01</p>
+          <h2 class="section-title" data-i18n="about.title">About me</h2>
+          <p data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+          <p data-i18n="about.p3"></p>
+        </div>
+        <aside class="about-side">
+          <figure class="about-photo">
+            <img src="img/about-trial.jpg" alt="Diego Gómez riding a trial motorbike over a rock" loading="lazy" width="1400" height="933">
+            <figcaption><span data-i18n="about.photo">Five years of trial gave me my technique on rocks.</span> <small>© Santiago Pixel</small></figcaption>
+          </figure>
+          <dl class="facts">
+          <div><dt data-i18n="facts.born">Born</dt><dd>2004</dd></div>
+          <div><dt data-i18n="facts.base">Based in</dt><dd data-i18n="facts.baseValue">Cercedilla, Madrid (Spain)</dd></div>
+          <div><dt data-i18n="facts.discipline">Discipline</dt><dd data-i18n="facts.disciplineValue">Enduro MTB</dd></div>
+          <div><dt data-i18n="facts.media">Media</dt><dd>BIKE · Sportlife.es</dd></div>
+          <div><dt data-i18n="facts.background">Background</dt><dd data-i18n="facts.backgroundValue">Moto &amp; bicycle trial · Ski instructor</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ CARRERAS ============ -->
+    <section id="races" class="section section-alt">
+      <div class="container">
+        <p class="section-kicker">02</p>
+        <h2 class="section-title" data-i18n="races.title">Races</h2>
+        <p class="section-intro" data-i18n="races.intro"></p>
+        <ol class="timeline" id="race-list"></ol>
+      </div>
+    </section>
+
+    <!-- ============ PRESENTACIONES INTERNACIONALES ============ -->
+    <section id="launches" class="section">
+      <div class="container">
+        <p class="section-kicker">03</p>
+        <h2 class="section-title" data-i18n="launches.title">International press launches</h2>
+        <p class="section-intro" data-i18n="launches.intro"></p>
+        <div class="launch-grid" id="launch-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ PORTADAS DE BIKE ============ -->
+    <section id="covers" class="section covers">
+      <div class="container">
+        <p class="section-kicker">04</p>
+        <h2 class="section-title" data-i18n="covers.title">On the cover</h2>
+        <p class="section-intro" data-i18n="covers.intro"></p>
+        <div class="cover-grid" id="cover-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ PRUEBAS ============ -->
+    <section id="tests" class="section section-alt">
+      <div class="container">
+        <p class="section-kicker">05</p>
+        <h2 class="section-title" data-i18n="tests.title">Bike tests</h2>
+        <p class="section-intro" data-i18n="tests.intro"></p>
+
+        <div class="filters" role="group" aria-label="Filter">
+          <button class="filter is-active" data-filter="all" data-i18n="filter.all">All</button>
+          <button class="filter" data-filter="emtb">eMTB</button>
+          <button class="filter" data-filter="mtb">MTB</button>
+          <button class="filter" data-filter="urban" data-i18n="filter.urban">Urban &amp; trekking</button>
+        </div>
+
+        <div class="test-grid" id="test-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ MISIÓN, VISIÓN Y VALORES ============ -->
+    <section id="values" class="section values">
+      <img class="values-bg" src="img/values-snow.jpg" alt="" loading="lazy">
+      <div class="container">
+        <p class="section-kicker">06</p>
+        <h2 class="section-title" data-i18n="values.title">Mission, vision &amp; values</h2>
+        <div class="values-grid">
+          <article class="value-card">
+            <span class="value-num">01</span>
+            <h3 data-i18n="values.missionT">Mission</h3>
+            <p data-i18n="values.mission"></p>
+          </article>
+          <article class="value-card">
+            <span class="value-num">02</span>
+            <h3 data-i18n="values.visionT">Vision</h3>
+            <p data-i18n="values.vision"></p>
+          </article>
+          <article class="value-card">
+            <span class="value-num">03</span>
+            <h3 data-i18n="values.valuesT">Values</h3>
+            <ul class="value-list">
+              <li data-i18n="values.v1"></li>
+              <li data-i18n="values.v2"></li>
+              <li data-i18n="values.v3"></li>
+              <li data-i18n="values.v4"></li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Temporada 2027: objetivos en formato compacto -->
+        <div class="season">
+          <p class="season-year">2027</p>
+          <div class="season-body">
+            <p class="season-quote" data-i18n="season.quote">A new season, new challenges and a huge desire to keep racing.</p>
+            <p data-i18n="season.text"></p>
+            <ul class="season-races">
+              <li data-i18n="season.r1">Endurama</li>
+              <li data-i18n="season.r2">Spanish Enduro Cup</li>
+              <li data-i18n="season.r3">Spanish Enduro Championship</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="contact-title" data-i18n="contact.title">Let's ride together</h2>
+        <p class="section-intro" data-i18n="contact.intro"></p>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:diegotgomez25@gmail.com">diegotgomez25@gmail.com</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/diegotgmez/" target="_blank" rel="noopener">@diegotgmez</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ VISTA DE DETALLE ============
+       Se rellena desde js/main.js cuando la URL es #/race/..., #/launch/... o #/test/... -->
+  <div id="detail" class="detail" hidden></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Diego Gómez</p>
+      <!-- Crédito del desarrollador: pon aquí tu nombre y tu GitHub -->
+      <p><span data-i18n="footer.credit">Website designed &amp; developed by</span> <a href="https://www.linkedin.com/in/alejandronicolascalvo-dev/" target="_blank" rel="noopener">Alejandro</a></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
